@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "hosts": [
+    "www.instagram.com",
+    "instagram.com",
+    "m.instagram.com"
+  ],
+  "inbox": "https://www.instagram.com/direct/inbox/",
+  "messagePrefixes": [
+    "/direct"
+  ],
+  "authPrefixes": [
+    "/accounts/login",
+    "/accounts/onetap",
+    "/accounts/two_factor",
+    "/accounts/password/reset",
+    "/accounts/logout",
+    "/accounts/confirm_email",
+    "/accounts/verify",
+    "/challenge",
+    "/checkpoint",
+    "/consent",
+    "/privacy/consent"
+  ],
+  "mediaPrefixes": [
+    "/reel",
+    "/reels",
+    "/stories",
+    "/p",
+    "/tv"
+  ],
+  "featureRoutes": {
+    "homePosts": [
+      "/p",
+      "/tv"
+    ],
+    "stories": [
+      "/stories"
+    ],
+    "reels": [
+      "/reel",
+      "/reels"
+    ],
+    "explore": [
+      "/explore",
+      "/search"
+    ]
+  },
+  "reservedProfiles": [
+    "accounts",
+    "api",
+    "about",
+    "challenge",
+    "checkpoint",
+    "consent",
+    "privacy",
+    "direct",
+    "explore",
+    "reel",
+    "reels",
+    "stories",
+    "p",
+    "tv",
+    "web",
+    "graphql",
+    "legal",
+    "help",
+    "static",
+    "oauth",
+    "developer",
+    "emails",
+    "settings",
+    "download",
+    "directory",
+    "d",
+    "ajax",
+    "login",
+    "logout",
+    "signup",
+    "share",
+    "broadcast",
+    "notifications",
+    "create",
+    "search"
+  ],
+  "home": "https://www.instagram.com/"
+}
